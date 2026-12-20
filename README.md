@@ -60,3 +60,7 @@ We followed the bronze, silver, and gold steps:
 - Dam locations shown on the dashboard are approximate.
 
 **GitHub Repository:** [Tubig Watch: Philippine Dam Water Levels](https://github.com/zasher-hub/ETLPIPELINE_Projectttt)
+
+Group Members
+Rodney Gulle Luzon Trillo
+James Prollo
