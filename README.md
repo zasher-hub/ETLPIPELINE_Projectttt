@@ -63,4 +63,4 @@ We followed the bronze, silver, and gold steps:
 
 Group Members
 Rodney Gulle Luzon Trillo
-James Prollo
+,James Prollo
