@@ -1,4 +1,4 @@
-# Tubig Watch: Philippine Dam Water Levels (ETL Pipeline and Dashboard)
+# Tubig Watch: Philippine Dam Water Levels 
 
 A small ETL pipeline and Streamlit dashboard about water supply in the Philippines.
 It uses PAGASA's daily water level reports for 9 dams in Luzon, including Angat Dam,
